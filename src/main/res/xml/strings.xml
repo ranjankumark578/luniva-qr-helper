@@ -1,0 +1,3 @@
+<resources>
+    <string name="svc_desc">Shows a QR receipt after a Luniva Collector deposit is saved. Reads only the Luniva screen.</string>
+</resources>
